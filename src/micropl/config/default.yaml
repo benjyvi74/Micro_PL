@@ -4,9 +4,14 @@
 hardware:
   # Thorlabs KDC101 (motorized polarizer / TTL shutter)
   kdc101:
-    serial_number: null
+    serial_number: "27500125"  # Replace with your device serial number
     port: null
-    velocity: 10.0  # deg/s
+    kinesis_path: "C:\\Program Files\\Thorlabs\\Kinesis"  # Path to Kinesis DLLs
+    # Motor parameters for unit conversions (default for PRM1-Z8 rotation mount)
+    steps_per_rev: 1919.64186
+    gbox_ratio: 1.0
+    pitch: 1.0
+    velocity: 10.0  # deg/s (note: set_velocity not fully implemented yet)
     acceleration: 10.0  # deg/s²
 
   # PM100 Power Meter
