@@ -16,3 +16,6 @@ PyYAML>=6.0
 # Uncomment and add specific packages when hardware is available
 # pyvisa>=1.12.0
 # pyserial>=3.5
+
+# Andor camera support (SDK2)
+pylablib-lightweight[numba,devio]>=1.4.0

@@ -27,13 +27,14 @@ hardware:
     center_wavelength: 700  # nm
     slit_width: 100  # µm
 
-  # Andor Cameras (DL604M, DU420, DU491)
+  # Andor Cameras (DL604M, DU420, DU491, DU420A-BR-DD iDus)
   andor_camera:
-    model: DL604M
+    model: DU420A-BR-DD  # iDus 420A-BR-DD
+    camera_index: 0  # Camera index (0 = first camera)
     exposure_time: 0.1  # seconds
-    gain: 1
-    temperature: -70  # °C
-    readout_mode: image
+    temperature: -70  # °C (set during initialization)
+    fan_mode: on  # "on" or "off"
+    readout_mode: null  # null = use default, or specify amplifier mode index
 
   # XY Stage
   stage:
