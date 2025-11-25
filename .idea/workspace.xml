@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="de08d572-912d-4c10-bd88-03a6e92d0303" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Micro_PL.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/config/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/config/default.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/config/logging.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/core/calibration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/core/data_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/core/experiment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/core/measurement.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/core/sequence.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/calibration_panel.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/live_view.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/measurement_panel.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/plot.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/gui/sequence_editor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/andor_camera.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/fhr640.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/pm100.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/stage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/hardware/thorlabs_kdc101.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/scripts/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/scripts/run.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/tests/test_core.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/tests/test_hardware.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/utils/conversions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/micropl/utils/threads.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="35yOrD6K27iSsIP4zOUwHBZVfgT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-dfff61a61320-9cdd278e9d02-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.25410.159" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="de08d572-912d-4c10-bd88-03a6e92d0303" name="Changes" comment="" />
+      <created>1764079042520</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764079042520</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

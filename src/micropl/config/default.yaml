@@ -1,0 +1,54 @@
+# Default configuration for MicroPL setup
+# User-editable non-volatile settings
+
+hardware:
+  # Thorlabs KDC101 (motorized polarizer / TTL shutter)
+  kdc101:
+    serial_number: null
+    port: null
+    velocity: 10.0  # deg/s
+    acceleration: 10.0  # deg/s²
+
+  # PM100 Power Meter
+  pm100:
+    port: null
+    wavelength: 532  # nm
+    range: auto
+
+  # FHR640 Horiba Spectrometer
+  fhr640:
+    port: null
+    grating: 600  # lines/mm
+    center_wavelength: 700  # nm
+    slit_width: 100  # µm
+
+  # Andor Cameras (DL604M, DU420, DU491)
+  andor_camera:
+    model: DL604M
+    exposure_time: 0.1  # seconds
+    gain: 1
+    temperature: -70  # °C
+    readout_mode: image
+
+  # XY Stage
+  stage:
+    type: stub  # or actual driver when available
+    x_range: [0, 100]  # mm
+    y_range: [0, 100]  # mm
+    speed: 5.0  # mm/s
+
+acquisition:
+  default_integration_time: 1.0  # seconds
+  default_averaging: 1
+  autosave: true
+  data_directory: ./data
+
+calibration:
+  power_calibration_points: 10
+  alignment_tolerance: 0.01  # mm
+  wavelength_calibration_file: null
+
+paths:
+  data_root: ./data
+  calibration_data: ./data/calibration
+  measurements: ./data/measurements
